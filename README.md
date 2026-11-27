@@ -3,8 +3,8 @@
 **Ingeniero en Sistemas · Software, Datos & Automatización con IA**  
 <sub> · Dark mode only</sub>
 
-Construyo software, pipelines de datos, integraciones de CRM y flujos automatizados. 
-Fan del orden técnico, los contenedores limpios y las interfaces minimalistas. *(No reparo impresoras).*
+Construyo software, integraciones y flujos automatizados. 
+Fan del orden técnico, y las interfaces minimalistas. *(No reparo impresoras).*
 
 ---
 

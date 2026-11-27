@@ -13,7 +13,6 @@ Fan del orden técnico, los contenedores limpios y las interfaces minimalistas. 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,cs,postgres,redis,docker,linux,git,vscode&theme=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,js,ts,cs,postgres,redis,docker,linux,git,vscode&theme=light" />
-  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=php,laravel,js,ts,cs,postgres,redis,docker,linux,git,vscode&theme=dark" />
 </picture>
 
 | Área | Herramientas |

@@ -18,8 +18,8 @@ Fan del orden técnico, los contenedores limpios y las interfaces minimalistas. 
 | Área | Herramientas |
 | :--- | :--- |
 | **Backend & Lenguajes** | PHP · Python · Laravel · JavaScript · TypeScript · C# |
-| **Datos & Infra** | PostgreSQL · Redis · Docker · Power BI · Active Directory |
-| **Automatización, CRM & IA** | n8n · Kommo CRM · GoHighLevel  |
+| **Datos ** | PostgreSQL · Redis · Docker · Power BI · Active Directory |
+| **Automatización, CRM ** | n8n · Kommo CRM · GoHighLevel  |
 | **Entorno** | Fedora KDE Plasma · Windows 11 ·  |
 
 ---

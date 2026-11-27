@@ -3,7 +3,7 @@
 **Ingeniero en Sistemas · Software, Datos & Automatización con IA**  
 <sub>Matamoros, Tamaulipas · Fedora KDE Plasma · Dark mode only</sub>
 
-Construyo software, pipelines de datos, integraciones de CRM y flujos automatizados con IA.  
+Construyo software, pipelines de datos, integraciones de CRM y flujos automatizados. 
 Fan del orden técnico, los contenedores limpios y las interfaces minimalistas. *(No reparo impresoras).*
 
 ---
@@ -20,17 +20,14 @@ Fan del orden técnico, los contenedores limpios y las interfaces minimalistas. 
 | :--- | :--- |
 | **Backend & Lenguajes** | PHP · Laravel · JavaScript · TypeScript · C# |
 | **Datos & Infra** | PostgreSQL · Redis · Docker · Power BI · Active Directory |
-| **Automatización, CRM & IA** | n8n · Kommo CRM · GoHighLevel · Claude · Gemini |
-| **Entorno** | Fedora KDE Plasma · Windows 11 · Starship · VS Code |
+| **Automatización, CRM & IA** | n8n · Kommo CRM · GoHighLevel  |
+| **Entorno** | Fedora KDE Plasma · Windows 11 ·  |
 
 ---
 
 ### Ahora
 
 - **Construyendo:** automatizaciones, agentes de IA e integraciones de datos.
-- **Setup:** Fedora KDE Plasma *(Papirus Dark · Bibata · Starship)* & Windows 11.
-- **Fuera de la terminal:** gaming competitivo, hardware y estética sci-fi / cyberpunk.
+- **Fuera de la terminal:** gaming competitivo, y basketball/
 
----
 
-<sub>`status: building` · Matamoros, MX</sub>

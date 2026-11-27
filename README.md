@@ -1,7 +1,7 @@
 ### `~` Lil-Cobra
 
 **Ingeniero en Sistemas · Software, Datos & Automatización con IA**  
-<sub>Matamoros, Tamaulipas · Fedora KDE Plasma · Dark mode only</sub>
+<sub> · Dark mode only</sub>
 
 Construyo software, pipelines de datos, integraciones de CRM y flujos automatizados. 
 Fan del orden técnico, los contenedores limpios y las interfaces minimalistas. *(No reparo impresoras).*
